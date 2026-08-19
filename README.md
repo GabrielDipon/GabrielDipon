@@ -11,7 +11,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 Currently a 3rd-year college student in the Bachelor of Science in Entertainment and Multimedia Computing (BSEMC) program at West Visayas State University Main Campus
-- 📖 **Currently working on:** MABUSHII KAGAYAKI CLUB - Season 1: Star-Crossed Reincarnation
+- 📖 **Currently working on:** MABUSHII KAGAYAKI CLUB - Season 1: STAR-CROSSED REINCARNATION
 - 🌱 **Currently learning:** Game Development, Animation, Concept Art, 3D Modelling
 - 🎨 **Skills:** 2D Illustrations, Concept Art, Story Writing, Character Design
 - ⚡ **Fun fact:** [Insert a fun or interesting fact here]
@@ -50,7 +50,7 @@
 
 | Project | Description |
 | :--- | :--- |
-| **🌌 Mabushii Kagayaki Club** | A digital novel featuring six celestial guardians facing the forces of chaos and ruin while discovering their origins and their reawakening. | 
+| **🌌 MABUSHII KAGAYAKI CLUB - Season 1: STAR-CROSSED REINCARNATION** | A digital novel featuring six celestial guardians facing the forces of chaos and ruin while discovering their origins and their reawakening. | 
 
 ---
 
