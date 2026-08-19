@@ -1,4 +1,4 @@
-# Hi there, I'm Gibby 👋
+# Hi there, I'm Gabriel 👋
 
 <div align="center">
 
